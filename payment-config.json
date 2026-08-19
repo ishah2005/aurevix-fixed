@@ -1,0 +1,32 @@
+{
+  "cashapp": {
+    "enabled": true,
+    "label": "Cash App",
+    "handle": "",
+    "note": "Use a Cash App Business account."
+  },
+  "venmo": {
+    "enabled": true,
+    "label": "Venmo",
+    "handle": "",
+    "note": "Use a Venmo Business Profile."
+  },
+  "zelle": {
+    "enabled": true,
+    "label": "Zelle",
+    "handle": "",
+    "note": "Use a business bank account that supports Zelle."
+  },
+  "paypal": {
+    "enabled": true,
+    "label": "PayPal",
+    "handle": "",
+    "note": "Goods & Services only. Do not use Friends & Family for customer orders."
+  },
+  "btc": {
+    "enabled": true,
+    "label": "Bitcoin",
+    "handle": "",
+    "note": "Send BTC only to the configured wallet address. Amount is confirmed manually."
+  }
+}

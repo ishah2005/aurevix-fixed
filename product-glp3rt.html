@@ -1,0 +1,115 @@
+<!doctype html><html><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>GLP-3 RT | Aurevix Sciences</title><link rel='stylesheet' href='styles.css'></head><body>
+<div class="age-gate" id="ageGate">
+  <div class="age-gate-card">
+    <img class="gate-logo" src="assets/logo.svg" alt="Aurevix Sciences">
+    <span class="eyebrow">ACCESS CONFIRMATION</span>
+    <h2>21+ · Research use only.</h2>
+    <p>Please confirm each statement before entering the catalog.</p>
+    <div class="age-gate-checks">
+      <label><input type="checkbox" id="gate21"> I am 21 years of age or older.</label>
+      <label><input type="checkbox" id="gateResearch"> I understand Aurevix products are offered for legitimate laboratory, analytical, or in-vitro research purposes only and are not for human or veterinary use.</label>
+      <label><input type="checkbox" id="gateNoMedical"> I understand Aurevix products are not medicines and are not offered to diagnose, treat, cure, or prevent disease.</label>
+    </div>
+    <div class="age-gate-actions">
+      <button class="gate-enter" id="gateEnter">Enter Aurevix</button>
+    </div>
+    <div class="gate-error" id="gateError"></div>
+    <div class="gate-researcher-exit">Not a researcher? <button type="button" id="gateExit">Exit</button></div>
+  </div>
+</div>
+<div class="ruo-banner"><b>RESEARCH USE ONLY:</b> Laboratory, analytical, and in-vitro research only. Not for human or veterinary use.</div>
+<header class="header">
+<a href="index.html" class="logo-link"><img src="assets/logo.svg" alt="Aurevix Sciences"></a>
+<nav><a href="catalog.html">Catalog</a><a href="coa.html">COAs</a><a href="order-documents.html">Order Documents</a><a href="index.html#quality">Quality</a><a href="index.html#faq">FAQ</a></nav>
+<button class="cart-trigger" data-open-cart>Bag <span data-cart-count>0</span></button></header>
+<main class='product-detail-page'>
+<div class='product-breadcrumbs'><a href='index.html'>Home</a><span>/</span><a href='catalog.html'>Catalog</a><span>/</span><b>GLP-3 RT</b></div>
+<section class='product-detail-grid'>
+<div class='detail-visual-shell'><div class='water-bottle'><div class='water-cap'></div><div class='water-body'><small>AUREVIX</small><strong>GLP-3 RT</strong><span>10 mg</span><em>RESEARCH MATERIAL</em></div></div></div>
+<div class='detail-info'>
+<span class='eyebrow'>INVESTIGATIONAL RESEARCH MATERIAL</span><h1>GLP-3 RT</h1><p class='detail-desc'>10 mg</p><div class='detail-price'>$69.99</div>
+<div class="product-buy-panel">
+  <div class="buy-price"><span>Price</span><strong>$69.99</strong></div>
+  <button class="add detail-add" disabled style="opacity:.45;cursor:not-allowed">Not available for ordering</button>
+  <div class="product-savings">This item remains under regulatory review.</div>
+</div>
+
+<div class="product-benefit-strip">
+  <div><small>Availability</small><b>In Stock</b></div>
+  <div><small>Shipping</small><b>$5.99 standard</b></div>
+  <div><small>Free shipping</small><b>$99+ subtotal</b></div>
+</div>
+
+<div class='checkout-cert'><b>Research-use acknowledgment:</b> Purchase and use must be consistent with legitimate laboratory, analytical, or in-vitro research. Not for human or veterinary use.</div>
+<div class='detail-specs'><div><span>Amount</span><b>10 mg</b></div><div><span>Inventory</span><b>In Stock</b></div><div><span>Status</span><b>Regulatory review</b></div><div><span>COA</span><b><a href='coa.html'>JP20260015 ↗</a></b></div></div><div class='research-footer-note'>The COA library preserves the tested compound identification shown by the laboratory report.</div>
+
+<div class="product-coa-card">
+  <div class="product-coa-head">
+    <div><small>LOT-LINKED DOCUMENTATION</small><h3>Certificate of Analysis</h3></div>
+    <span class="coa-verified-badge">REPORT ON FILE</span>
+  </div>
+  <div class="product-coa-grid">
+    <div><span>Batch</span><b>JP20260015</b></div>
+    <div><span>Purity</span><b>99.103%</b></div>
+    <div><span>Amount</span><b>10 mg</b></div>
+    <div><span>Analysis date</span><b>05 May 2026</b></div>
+  </div>
+  <div class="product-coa-actions">
+    <a href="assets/coa-rt10-jp20260015.pdf" target="_blank">View full COA ↗</a>
+    <a class="secondary" href="coa.html">COA Library</a>
+  </div>
+  <div class="product-coa-note">The laboratory report itself preserves the tested compound identification. The storefront lists the amount as 10 mg.</div>
+</div>
+<div class="lot-link-callout"><b>Your lot documents stay with your order.</b><span>If this product becomes orderable in the future, fulfilled orders can retain the exact lot-to-COA link in the Order Documents center.</span></div>
+
+
+<div class="related-products"><span class="eyebrow">RELATED PRODUCTS</span><h3>Continue browsing.</h3>
+<div class="related-grid">
+<a class="related-card" href="product-ghkcu.html"><small>RESEARCH MATERIAL</small><b>GHK-Cu</b><span>100 mg · $49.99</span></a>
+<a class="related-card" href="product-water-3ml.html"><small>LAB SUPPLY</small><b>Benzyl Alcohol Water</b><span>3 mL · $5.99</span></a>
+<a class="related-card" href="product-water-10ml.html"><small>LAB SUPPLY</small><b>Benzyl Alcohol Water</b><span>10 mL · $14.99</span></a>
+</div></div>
+<div class='research-footer-note'>No medical advice is provided. Product pages are not intended to support human or veterinary administration.</div>
+</div></section></main>
+<script>
+(function(){
+ const gate=document.getElementById('ageGate');
+ if(!gate) return;
+ if(localStorage.getItem('aurevix_gate_ok')==='1') gate.classList.add('hidden');
+ document.getElementById('gateEnter')?.addEventListener('click',()=>{
+   const ok=document.getElementById('gate21').checked &&
+            document.getElementById('gateResearch').checked &&
+            document.getElementById('gateNoMedical').checked;
+   if(!ok){
+     document.getElementById('gateError').textContent='Please confirm all three statements to continue.';
+     return;
+   }
+   localStorage.setItem('aurevix_gate_ok','1');
+   gate.classList.add('hidden');
+ });
+ document.getElementById('gateExit')?.addEventListener('click',()=>history.length>1?history.back():location.replace('about:blank'));
+})();
+</script>
+
+<div class="cart-backdrop" id="cartBackdropV8"></div>
+<aside class="cart-drawer" id="cartDrawerV8" aria-label="Shopping bag">
+  <div class="cart-drawer-head">
+    <div><span class="eyebrow">YOUR BAG</span><h2>Cart</h2></div>
+    <button class="cart-close" id="cartCloseV8" aria-label="Close cart">×</button>
+  </div>
+  <div class="cart-items-v8" id="cartItemsV8"></div>
+  <div class="cart-footer-v8">
+    <div class="shipping-progress" id="shippingProgressV8">Free standard shipping on $99+.</div>
+    <div class="cart-totals-v8">
+      <div><span>Cart</span><strong id="cartMerchandiseV8">$0.00</strong></div>
+      <div><span>Quantity discount</span><strong id="cartSavingsV8">−$0.00</strong></div>
+      <div><span>Subtotal</span><strong id="cartSubtotalV8">$0.00</strong></div>
+      <div><span>Standard shipping</span><strong id="cartShippingV8">$0.00</strong></div>
+      <div class="grand"><span>Total</span><strong id="cartTotalV8">$0.00</strong></div>
+    </div>
+    <a class="cart-checkout-btn disabled" id="cartCheckoutV8" href="checkout.html">Checkout ↗</a>
+  </div>
+</aside>
+
+<script src="app.js"></script>
+</body></html>

@@ -1,0 +1,75 @@
+<!doctype html><html><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>Catalog | Aurevix Sciences</title><link rel='stylesheet' href='styles.css'></head><body>
+<div class="age-gate" id="ageGate">
+  <div class="age-gate-card">
+    <img class="gate-logo" src="assets/logo.svg" alt="Aurevix Sciences">
+    <span class="eyebrow">ACCESS CONFIRMATION</span>
+    <h2>21+ · Research use only.</h2>
+    <p>Please confirm each statement before entering the catalog.</p>
+    <div class="age-gate-checks">
+      <label><input type="checkbox" id="gate21"> I am 21 years of age or older.</label>
+      <label><input type="checkbox" id="gateResearch"> I understand Aurevix products are offered for legitimate laboratory, analytical, or in-vitro research purposes only and are not for human or veterinary use.</label>
+      <label><input type="checkbox" id="gateNoMedical"> I understand Aurevix products are not medicines and are not offered to diagnose, treat, cure, or prevent disease.</label>
+    </div>
+    <div class="age-gate-actions">
+      <button class="gate-enter" id="gateEnter">Enter Aurevix</button>
+    </div>
+    <div class="gate-error" id="gateError"></div>
+    <div class="gate-researcher-exit">Not a researcher? <button type="button" id="gateExit">Exit</button></div>
+  </div>
+</div>
+<div class="ruo-banner"><b>RESEARCH USE ONLY:</b> Laboratory, analytical, and in-vitro research only. Not for human or veterinary use.</div>
+<header class="header">
+<a href="index.html" class="logo-link"><img src="assets/logo.svg" alt="Aurevix Sciences"></a>
+<nav><a href="catalog.html">Catalog</a><a href="coa.html">COAs</a><a href="order-documents.html">Order Documents</a><a href="index.html#quality">Quality</a><a href="index.html#faq">FAQ</a></nav>
+<button class="cart-trigger" data-open-cart>Bag <span data-cart-count>0</span></button></header>
+<main class='catalog-page'>
+<section class='catalog-hero'><span class='eyebrow'>FULL CATALOG</span><h1>Browse Aurevix.</h1><p>Open any product to view specifications, batch status, documentation, and ordering status.</p></section>
+<section class='catalog-grid'>
+<article class='catalog-card'><a class='catalog-visual' href='product-glp3rt.html'><div class='water-bottle'><div class='water-cap'></div><div class='water-body'><small>AUREVIX</small><strong>GLP-3 RT</strong><span>10 mg</span><em>RESEARCH MATERIAL</em></div></div></a><div class='catalog-copy'><small>INVESTIGATIONAL RESEARCH MATERIAL</small><div class='row'><h2>GLP-3 RT</h2><strong>$69.99</strong></div><p>10 mg</p><div class='meta'><span>Inventory: In Stock</span><span>Regulatory review</span></div><a class='catalog-link' href='product-glp3rt.html'>View product →</a></div></article>
+<article class='catalog-card'><a class='catalog-visual' href='product-ghkcu.html'><img src='assets/ghkcu-product.svg' alt='GHK-Cu'></a><div class='catalog-copy'><small>RESEARCH MATERIAL</small><div class='row'><h2>GHK-Cu</h2><strong>$49.99</strong></div><p>100 mg</p><div class='discount-note'>Buy 3+ save 5% · Buy 5+ save 10%</div><div class='meta'><span>Status: In Stock</span><span>COA: JP20260010</span></div><a class='catalog-link' href='product-ghkcu.html'>View product →</a></div></article>
+<article class='catalog-card'><a class='catalog-visual' href='product-water-3ml.html'><div class='water-bottle'><div class='water-cap'></div><div class='water-body'><small>AUREVIX</small><strong>Benzyl Alcohol Water</strong><span>3 mL</span><em>LAB SUPPLY</em></div></div></a><div class='catalog-copy'><small>LAB SUPPLY</small><div class='row'><h2>Benzyl Alcohol Water</h2><strong>$5.99</strong></div><p>3 mL</p><a class='catalog-link' href='product-water-3ml.html'>View product →</a></div></article>
+<article class='catalog-card'><a class='catalog-visual' href='product-water-10ml.html'><div class='water-bottle large-water'><div class='water-cap'></div><div class='water-body'><small>AUREVIX</small><strong>Benzyl Alcohol Water</strong><span>10 mL</span><em>LAB SUPPLY</em></div></div></a><div class='catalog-copy'><small>LAB SUPPLY</small><div class='row'><h2>Benzyl Alcohol Water</h2><strong>$14.99</strong></div><p>10 mL</p><a class='catalog-link' href='product-water-10ml.html'>View product →</a></div></article>
+</section>
+</main>
+<script>
+(function(){
+ const gate=document.getElementById('ageGate');
+ if(!gate) return;
+ if(localStorage.getItem('aurevix_gate_ok')==='1') gate.classList.add('hidden');
+ document.getElementById('gateEnter')?.addEventListener('click',()=>{
+   const ok=document.getElementById('gate21').checked &&
+            document.getElementById('gateResearch').checked &&
+            document.getElementById('gateNoMedical').checked;
+   if(!ok){
+     document.getElementById('gateError').textContent='Please confirm all three statements to continue.';
+     return;
+   }
+   localStorage.setItem('aurevix_gate_ok','1');
+   gate.classList.add('hidden');
+ });
+ document.getElementById('gateExit')?.addEventListener('click',()=>history.length>1?history.back():location.replace('about:blank'));
+})();
+</script>
+
+<div class="cart-backdrop" id="cartBackdropV8"></div>
+<aside class="cart-drawer" id="cartDrawerV8" aria-label="Shopping bag">
+  <div class="cart-drawer-head">
+    <div><span class="eyebrow">YOUR BAG</span><h2>Cart</h2></div>
+    <button class="cart-close" id="cartCloseV8" aria-label="Close cart">×</button>
+  </div>
+  <div class="cart-items-v8" id="cartItemsV8"></div>
+  <div class="cart-footer-v8">
+    <div class="shipping-progress" id="shippingProgressV8">Free standard shipping on $99+.</div>
+    <div class="cart-totals-v8">
+      <div><span>Cart</span><strong id="cartMerchandiseV8">$0.00</strong></div>
+      <div><span>Quantity discount</span><strong id="cartSavingsV8">−$0.00</strong></div>
+      <div><span>Subtotal</span><strong id="cartSubtotalV8">$0.00</strong></div>
+      <div><span>Standard shipping</span><strong id="cartShippingV8">$0.00</strong></div>
+      <div class="grand"><span>Total</span><strong id="cartTotalV8">$0.00</strong></div>
+    </div>
+    <a class="cart-checkout-btn disabled" id="cartCheckoutV8" href="checkout.html">Checkout ↗</a>
+  </div>
+</aside>
+
+<script src="app.js"></script>
+</body></html>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 760">
+<defs>
+<linearGradient id="g" x1="0" x2="1"><stop stop-color="#7664ff"/><stop offset="1" stop-color="#64e4c8"/></linearGradient>
+<filter id="s"><feDropShadow dx="0" dy="22" stdDeviation="18" flood-opacity=".18"/></filter>
+</defs>
+<rect width="620" height="760" fill="none"/>
+<g filter="url(#s)" transform="translate(115 55)">
+<rect x="95" y="10" width="200" height="92" rx="18" fill="#20232d"/>
+<rect x="118" y="0" width="154" height="24" rx="8" fill="#4b4f5d"/>
+<rect x="55" y="92" width="280" height="505" rx="54" fill="#fbfaf7" stroke="#cfd1d7" stroke-width="4"/>
+<rect x="75" y="225" width="240" height="240" rx="18" fill="#11131a"/>
+<rect x="75" y="225" width="240" height="12" rx="6" fill="url(#g)"/>
+<text x="195" y="282" text-anchor="middle" fill="#fff" font-family="Arial" font-size="19" font-weight="700" letter-spacing="3">AUREVIX</text>
+<text x="195" y="312" text-anchor="middle" fill="#b9bdc7" font-family="Arial" font-size="10" letter-spacing="2">SCIENCES</text>
+<text x="195" y="370" text-anchor="middle" fill="#fff" font-family="Arial" font-size="34" font-weight="700">GHK-Cu</text>
+<text x="195" y="404" text-anchor="middle" fill="#64e4c8" font-family="Arial" font-size="16" font-weight="700">100 mg</text>
+<text x="195" y="440" text-anchor="middle" fill="#b9bdc7" font-family="Arial" font-size="9" letter-spacing="2">RESEARCH MATERIAL</text>
+</g></svg>

@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Checkout | Aurevix Sciences</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="age-gate" id="ageGate">
+  <div class="age-gate-card">
+    <img class="gate-logo" src="assets/logo.svg" alt="Aurevix Sciences">
+    <span class="eyebrow">ACCESS CONFIRMATION</span>
+    <h2>21+ · Research use only.</h2>
+    <p>Please confirm each statement before entering the catalog.</p>
+    <div class="age-gate-checks">
+      <label><input type="checkbox" id="gate21"> I am 21 years of age or older.</label>
+      <label><input type="checkbox" id="gateResearch"> I understand Aurevix products are offered for legitimate laboratory, analytical, or in-vitro research purposes only and are not for human or veterinary use.</label>
+      <label><input type="checkbox" id="gateNoMedical"> I understand Aurevix products are not medicines and are not offered to diagnose, treat, cure, or prevent disease.</label>
+    </div>
+    <div class="age-gate-actions">
+      <button class="gate-enter" id="gateEnter">Enter Aurevix</button>
+    </div>
+    <div class="gate-error" id="gateError"></div>
+    <div class="gate-researcher-exit">Not a researcher? <button type="button" id="gateExit">Exit</button></div>
+  </div>
+</div>
+<div class="ruo-banner"><b>RESEARCH USE ONLY:</b> Laboratory, analytical, and in-vitro research only. Not for human or veterinary use.</div>
+<div class="topbar"><span>SECURE CHECKOUT</span><span>$5.99 standard shipping · Free shipping $99+</span><span>aurevixsciences@gmail.com</span></div>
+
+<header class="header">
+  <a href="index.html" class="logo-link"><img src="assets/logo.svg" alt="Aurevix Sciences"></a>
+  <nav><a href="catalog.html">Catalog</a><a href="coa.html">COAs</a><a href="order-documents.html">Order Documents</a></nav>
+  <button class="cart-trigger" data-open-cart>Bag <span data-cart-count>0</span></button>
+</header>
+
+<main class="checkout-page-v8" id="checkoutRootV8">
+  <div class="checkout-breadcrumb"><a href="index.html">Home</a><span>/</span><a href="catalog.html">Catalog</a><span>/</span><b>Checkout</b></div>
+  <section class="checkout-heading">
+    <span class="eyebrow">CHECKOUT</span>
+    <h1>Complete your order.</h1>
+    <p>Enter your shipping details and confirm the required research-use statements. Payment processing will be connected only through a merchant setup that supports the final catalog.</p>
+  </section>
+
+  <div class="checkout-empty-v8" id="checkoutEmptyV8" style="display:none">
+    <h2>Your bag is empty.</h2>
+    <p>Add an eligible product before continuing to checkout.</p>
+    <a href="catalog.html">Browse catalog ↗</a>
+  </div>
+
+  <div class="checkout-layout-v8" id="checkoutLayoutV8">
+    <form class="checkout-card-v8" id="checkoutFormV8">
+      <span class="eyebrow">SHIPPING</span><h2>Contact & delivery</h2>
+      <div class="checkout-form-grid">
+        <div class="checkout-field"><label>First name</label><input name="firstName" autocomplete="given-name" required></div>
+        <div class="checkout-field"><label>Last name</label><input name="lastName" autocomplete="family-name" required></div>
+        <div class="checkout-field full"><label>Email</label><input type="email" name="email" autocomplete="email" required></div>
+        <div class="checkout-field full"><label>Phone (optional)</label><input name="phone" autocomplete="tel"></div>
+        <div class="checkout-field full"><label>Address</label><input name="address1" autocomplete="address-line1" required></div>
+        <div class="checkout-field full"><label>Apartment, suite, etc. (optional)</label><input name="address2" autocomplete="address-line2"></div>
+        <div class="checkout-field full"><label>City</label><input name="city" autocomplete="address-level2" required></div>
+        <div class="address-row">
+          <div class="checkout-field"><label>State</label><select name="state" autocomplete="address-level1" required>
+            <option value="">Select</option>
+            <option>AL</option><option>AK</option><option>AZ</option><option>AR</option><option>CA</option><option>CO</option><option>CT</option><option>DE</option><option>FL</option><option>GA</option><option>HI</option><option>ID</option><option>IL</option><option>IN</option><option>IA</option><option>KS</option><option>KY</option><option>LA</option><option>ME</option><option>MD</option><option>MA</option><option>MI</option><option>MN</option><option>MS</option><option>MO</option><option>MT</option><option>NE</option><option>NV</option><option>NH</option><option>NJ</option><option>NM</option><option>NY</option><option>NC</option><option>ND</option><option>OH</option><option>OK</option><option>OR</option><option>PA</option><option>RI</option><option>SC</option><option>SD</option><option>TN</option><option>TX</option><option>UT</option><option>VT</option><option>VA</option><option>WA</option><option>WV</option><option>WI</option><option>WY</option><option>DC</option>
+          </select></div>
+          <div class="checkout-field"><label>ZIP</label><input name="zip" inputmode="numeric" autocomplete="postal-code" pattern="[0-9]{5}(-[0-9]{4})?" required></div>
+          <div class="checkout-field"><label>Country</label><input value="United States" disabled></div>
+        </div>
+      </div>
+
+      
+<div class="acknowledgment-box" style="margin-top:18px">
+  <span class="eyebrow">PAYMENT METHOD</span>
+  <div class="payment-methods">
+    <label class="payment-method"><input type="radio" name="paymentMethod" value="cashapp" required><div class="pm-top"><b>Cash App</b><span class="pm-badge">DIRECT</span></div><small>Business payment through your configured Cash App Business account.</small></label>
+    <label class="payment-method"><input type="radio" name="paymentMethod" value="venmo" required><div class="pm-top"><b>Venmo</b><span class="pm-badge">DIRECT</span></div><small>Business payment through your configured Venmo Business Profile.</small></label>
+    <label class="payment-method"><input type="radio" name="paymentMethod" value="zelle" required><div class="pm-top"><b>Zelle</b><span class="pm-badge">DIRECT</span></div><small>Bank-to-bank payment through a business account that supports Zelle.</small></label>
+    <label class="payment-method"><input type="radio" name="paymentMethod" value="paypal" required><div class="pm-top"><b>PayPal</b><span class="pm-badge">PAYPAL</span></div><small>Pay through your configured PayPal account.</small></label>
+
+    <label class="payment-method"><input type="radio" name="paymentMethod" value="btc" required><div class="pm-top"><b>Bitcoin</b><span class="pm-badge">BTC</span></div><small>Send BTC to the configured wallet address. Payment is manually verified before fulfillment.</small></label>
+  </div>
+  <div class="manual-payment-note">After submitting the order, the customer sees payment instructions. The order remains <b>Pending Payment</b> until you verify the transfer manually.</div>
+</div>
+
+<div class="acknowledgment-box">
+        <span class="eyebrow">REQUIRED CONFIRMATIONS</span>
+        <label><input type="checkbox" name="age21" required> I confirm that I am 21 years of age or older.</label>
+        <label><input type="checkbox" name="researchOnly" required> I confirm that this order is for legitimate laboratory, analytical, or in-vitro research purposes.</label>
+        <label><input type="checkbox" name="noHumanUse" required> I understand the products are not for human or veterinary use and are not medicines.</label>
+      </div>
+
+      <button class="checkout-submit" id="checkoutSubmitV8" type="submit">Continue to payment ↗</button>
+      <div class="checkout-status" id="checkoutStatusV8">No card credentials are collected. Payment is completed separately using the selected direct-payment method and then manually verified.</div>
+    </form>
+
+    <aside class="checkout-card-v8 checkout-summary-card">
+      <span class="eyebrow">ORDER SUMMARY</span><h2>Your bag</h2>
+      <div class="checkout-summary-items" id="checkoutSummaryItemsV8"></div>
+      <div class="checkout-summary-totals">
+        <div><span>Cart</span><strong id="checkoutMerchV8">$0.00</strong></div>
+        <div><span>Quantity discount</span><strong id="checkoutSaveV8">−$0.00</strong></div>
+        <div><span>Subtotal</span><strong id="checkoutSubV8">$0.00</strong></div>
+        <div><span>Standard shipping</span><strong id="checkoutShipV8">$0.00</strong></div>
+        <div class="total"><span>Total</span><strong id="checkoutTotalV8">$0.00</strong></div>
+      </div>
+      <div class="checkout-security-note">Your shipping information is used to fulfill the order. The production site should serve this page over HTTPS and store order data on the server rather than in the browser.</div>
+    </aside>
+  </div>
+</main>
+
+<div class="cart-backdrop" id="cartBackdropV8"></div>
+<aside class="cart-drawer" id="cartDrawerV8" aria-label="Shopping bag">
+  <div class="cart-drawer-head">
+    <div><span class="eyebrow">YOUR BAG</span><h2>Cart</h2></div>
+    <button class="cart-close" id="cartCloseV8" aria-label="Close cart">×</button>
+  </div>
+  <div class="cart-items-v8" id="cartItemsV8"></div>
+  <div class="cart-footer-v8">
+    <div class="shipping-progress" id="shippingProgressV8">Free standard shipping on $99+.</div>
+    <div class="cart-totals-v8">
+      <div><span>Cart</span><strong id="cartMerchandiseV8">$0.00</strong></div>
+      <div><span>Quantity discount</span><strong id="cartSavingsV8">−$0.00</strong></div>
+      <div><span>Subtotal</span><strong id="cartSubtotalV8">$0.00</strong></div>
+      <div><span>Standard shipping</span><strong id="cartShippingV8">$0.00</strong></div>
+      <div class="grand"><span>Total</span><strong id="cartTotalV8">$0.00</strong></div>
+    </div>
+    <a class="cart-checkout-btn disabled" id="cartCheckoutV8" href="checkout.html">Checkout ↗</a>
+  </div>
+</aside>
+
+<script src="app.js"></script>
+<script>
+(function(){
+ const gate=document.getElementById('ageGate');
+ if(!gate) return;
+ if(localStorage.getItem('aurevix_gate_ok')==='1') gate.classList.add('hidden');
+ document.getElementById('gateEnter')?.addEventListener('click',()=>{
+   const ok=document.getElementById('gate21').checked &&
+            document.getElementById('gateResearch').checked &&
+            document.getElementById('gateNoMedical').checked;
+   if(!ok){
+     document.getElementById('gateError').textContent='Please confirm all three statements to continue.';
+     return;
+   }
+   localStorage.setItem('aurevix_gate_ok','1');
+   gate.classList.add('hidden');
+ });
+ document.getElementById('gateExit')?.addEventListener('click',()=>history.length>1?history.back():location.replace('about:blank'));
+})();
+</script>
+</body></html>

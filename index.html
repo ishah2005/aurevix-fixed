@@ -1,0 +1,265 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aurevix Sciences — Research, Refined.</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="age-gate" id="ageGate">
+  <div class="age-gate-card">
+    <img class="gate-logo" src="assets/logo.svg" alt="Aurevix Sciences">
+    <span class="eyebrow">ACCESS CONFIRMATION</span>
+    <h2>21+ · Research use only.</h2>
+    <p>Please confirm each statement before entering the catalog.</p>
+    <div class="age-gate-checks">
+      <label><input type="checkbox" id="gate21"> I am 21 years of age or older.</label>
+      <label><input type="checkbox" id="gateResearch"> I understand Aurevix products are offered for legitimate laboratory, analytical, or in-vitro research purposes only and are not for human or veterinary use.</label>
+      <label><input type="checkbox" id="gateNoMedical"> I understand Aurevix products are not medicines and are not offered to diagnose, treat, cure, or prevent disease.</label>
+    </div>
+    <div class="age-gate-actions">
+      <button class="gate-enter" id="gateEnter">Enter Aurevix</button>
+    </div>
+    <div class="gate-error" id="gateError"></div>
+    <div class="gate-researcher-exit">Not a researcher? <button type="button" id="gateExit">Exit</button></div>
+  </div>
+</div>
+<div class="ruo-banner"><b>RESEARCH USE ONLY:</b> Laboratory, analytical, and in-vitro research only. Not for human or veterinary use.</div>
+
+<div class="topbar"><span>AUREVIX SCIENCES</span><span>$5.99 standard shipping · Free shipping $99+</span><span>Support: aurevixsciences@gmail.com</span></div>
+
+<header class="header">
+  <a href="index.html" class="logo-link"><img src="assets/logo.svg" alt="Aurevix Sciences"></a>
+  <nav><a href="catalog.html">Catalog</a><a href="#shop">Shop</a><a href="#quality">Quality</a><a href="coa.html">COAs</a><a href="order-documents.html">Order Documents</a><a href="#faq">FAQ</a></nav>
+  <div class="header-actions"><button class="cart-trigger" id="cartOpen">Bag <span id="cartCount">0</span></button></div>
+</header>
+
+
+<main>
+<section class="home-hero">
+  <div class="home-hero-copy">
+    <span class="eyebrow">AUREVIX SCIENCES</span>
+    <h1>Research<br><em>without the noise.</em></h1>
+    <p>Research materials with clear product information, lot-linked documentation, and a storefront designed around transparency.</p>
+    <div class="actions">
+      <a class="btn primary" href="#shop">Shop research materials ↗</a>
+      <a class="btn ghost" href="coa.html">View COAs</a>
+    </div>
+    <div class="home-badges">
+      <span>Lot-linked COAs</span>
+      <span>$5.99 standard shipping</span>
+      <span>Free shipping $99+</span>
+    </div>
+  </div>
+
+  <div class="home-hero-visual">
+    <div class="hero-orbit orbit-one"></div>
+    <div class="hero-orbit orbit-two"></div>
+    <img src="assets/ghkcu-product.svg" alt="Aurevix GHK-Cu product concept">
+    <div class="floating-chip chip-top"><b>GHK-Cu</b><span>100 mg</span></div>
+    <div class="floating-chip chip-bottom"><b>COA</b><span>Batch-linked</span></div>
+  </div>
+</section>
+
+<section class="home-proofbar">
+  <span>RESEARCH MATERIALS</span><i>✦</i>
+  <span>LOT TRACEABILITY</span><i>✦</i>
+  <span>INDEPENDENT REPORTS</span><i>✦</i>
+  <span>U.S. FULFILLMENT</span>
+</section>
+
+<section class="wrap home-section" id="shop">
+  <div class="home-section-head">
+    <div>
+      <span class="eyebrow">SHOP</span>
+      <h2>Curated research catalog.</h2>
+    </div>
+    <p>Start with a focused catalog. Each product page will carry its own specifications, batch status, and supporting documentation.</p>
+  </div>
+
+  <div class="home-product-grid">
+    <article class="home-product-card featured">
+      <div class="home-product-art">
+        <span class="stock-pill">IN STOCK</span>
+        <img src="assets/ghkcu-product.svg" alt="GHK-Cu 100 mg">
+      </div>
+      <div class="home-product-copy">
+        <small>RESEARCH MATERIAL</small>
+        <div class="row"><h3>GHK-Cu</h3><strong>$49.99</strong></div>
+        <p>100 mg · Lyophilized vial</p>
+        <div class="discount-note">Buy 3+ save 5% · Buy 5+ save 10%</div>
+        <div class="meta"><span>COA: JP20260010</span><span>Status: In Stock</span></div>
+        <button class="add" data-product="GHK-Cu 100 mg" data-price="49.99" data-discount="tiered">Add to bag</button>
+      </div>
+    </article>
+
+    <article class="home-product-card compact">
+      <div class="water-visual">
+        <span class="stock-pill">IN STOCK</span>
+        <div class="water-bottle">
+          <div class="water-cap"></div>
+          <div class="water-body"><small>AUREVIX</small><strong>Benzyl Alcohol Water</strong><span>3 mL</span><em>LAB SUPPLY</em></div>
+        </div>
+      </div>
+      <div class="home-product-copy">
+        <small>LABORATORY SUPPLY</small>
+        <div class="row"><h3>Benzyl Alcohol Water</h3><strong>$5.99</strong></div>
+        <p>3 mL</p>
+        <div class="discount-note">Buy 3+ save 5% · Buy 5+ save 10%</div>
+        <button class="add" data-product="Benzyl Alcohol Water 3 mL" data-price="5.99" data-discount="tiered">Add to bag</button>
+      </div>
+    </article>
+
+    <article class="home-product-card compact">
+      <div class="water-visual">
+        <span class="stock-pill">IN STOCK</span>
+        <div class="water-bottle large-water">
+          <div class="water-cap"></div>
+          <div class="water-body"><small>AUREVIX</small><strong>Benzyl Alcohol Water</strong><span>10 mL</span><em>LAB SUPPLY</em></div>
+        </div>
+      </div>
+      <div class="home-product-copy">
+        <small>LABORATORY SUPPLY</small>
+        <div class="row"><h3>Benzyl Alcohol Water</h3><strong>$14.99</strong></div>
+        <p>10 mL</p>
+        <div class="discount-note">Buy 3+ save 5% · Buy 5+ save 10%</div>
+        <button class="add" data-product="Benzyl Alcohol Water 10 mL" data-price="14.99" data-discount="tiered">Add to bag</button>
+      </div>
+    </article>
+
+    <article class="home-product-card compact muted-product">
+      <div class="reta-visual">
+        <span class="review-pill">REGULATORY REVIEW</span>
+        <div class="reta-vial">
+          <div class="water-cap"></div>
+          <div class="water-body"><small>AUREVIX</small><strong>GLP-3 RT</strong><span>10 mg</span><em>RESEARCH MATERIAL</em></div>
+        </div>
+      </div>
+      <div class="home-product-copy">
+        <small>INVESTIGATIONAL RESEARCH MATERIAL</small>
+        <div class="row"><h3>GLP-3 RT</h3><strong>$69.99</strong></div>
+        <p>10 mg</p>
+        <div class="meta"><span>Inventory: In Stock</span><span>Status: Review</span></div>
+        <button class="add" disabled style="opacity:.45;cursor:not-allowed">Not available for ordering</button>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="home-coa">
+  <div class="wrap home-coa-grid">
+    <div class="home-coa-copy">
+      <span class="eyebrow light">CERTIFICATES OF ANALYSIS</span>
+      <h2>Proof should be easy to find.</h2>
+      <p>Our COA library keeps batch information, analytical reports, and product records organized in one place.</p>
+      <a class="btn light-btn" href="coa.html">Open COA Library ↗</a>
+    </div>
+    <div class="coa-preview">
+      <div class="coa-sheet">
+        <span class="coa-sheet-label">CERTIFICATE OF ANALYSIS</span>
+        <h3>GHK-Cu</h3>
+        <div><small>Batch</small><b>JP20260010</b></div>
+        <div><small>Purity</small><b>99.814%</b></div>
+        <div><small>Measured content</small><b>103.80 mg</b></div>
+        <span class="coa-stamp">REPORT<br>ON FILE</span>
+      </div>
+      <div class="coa-sheet back">
+        <span class="coa-sheet-label">CERTIFICATE OF ANALYSIS</span>
+        <h3>GLP-3 RT</h3>
+        <div><small>Batch</small><b>JP20260015</b></div>
+        <div><small>Purity</small><b>99.103%</b></div>
+        <div><small>Amount</small><b>10 mg</b></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="wrap home-section home-standard" id="quality">
+  <div class="home-section-head">
+    <div><span class="eyebrow">THE AUREVIX STANDARD</span><h2>Built around proof.</h2></div>
+    <p>The brand should feel premium, but the important part is what sits behind the design: traceable inventory, controlled claims, and clear records.</p>
+  </div>
+  <div class="standard-cards">
+    <article><span>01</span><h3>Lot traceability</h3><p>Batch information stays connected to the exact inventory being sold.</p></article>
+    <article><span>02</span><h3>Analytical records</h3><p>Reports are displayed with the batch they correspond to.</p></article>
+    <article><span>03</span><h3>Clear product data</h3><p>Amount, format, price, and status are easy to find.</p></article>
+    <article><span>04</span><h3>Simple fulfillment</h3><p>$5.99 standard shipping, with free U.S. shipping at $99+.</p></article>
+  </div>
+</section>
+
+<section class="home-shipping">
+  <div class="wrap shipping-inner">
+    <div><span class="eyebrow">SHIPPING</span><h2>$5.99 flat.<br>Free at $99+.</h2></div>
+    <p>Simple shipping now. Live carrier rates can come later once order volume justifies it.</p>
+  </div>
+</section>
+
+
+<section class="wrap home-section">
+  <div class="home-section-head">
+    <div><span class="eyebrow">LOT DOCUMENTS</span><h2>Keep the proof with the order.</h2></div>
+    <div><p>For fulfilled research-material orders, Aurevix can preserve the exact lot assigned to the order and keep its COA accessible later.</p><a class="btn ghost" href="order-documents.html">Order Documents ↗</a></div>
+  </div>
+</section>
+
+<section class="wrap home-section faq" id="faq">
+  <div><span class="eyebrow">FAQ</span><h2>Quick answers.</h2></div>
+  <div>
+    <details open><summary>How much is shipping?<span>+</span></summary><p>Standard U.S. shipping is $5.99. Orders with a discounted merchandise subtotal of $99 or more receive free standard shipping.</p></details>
+    <details><summary>Do you offer quantity discounts?<span>+</span></summary><p>Yes. Buy 3–4 of the same eligible SKU and receive 5% off that SKU. Buy 5 or more of the same eligible SKU and receive 10% off.</p></details>
+    <details><summary>Where can I find COAs?<span>+</span></summary><p>Use the COA Library to view the analytical reports currently on file and search by batch.</p></details>
+    <details><summary>What are these products intended for?<span>+</span></summary><p>Products are presented for legitimate laboratory and research purposes and not for human consumption or therapeutic use.</p></details>
+  </div>
+</section>
+</main>
+
+
+<footer><img src="assets/logo.svg" alt="Aurevix Sciences"><div><b>aurevixsciences@gmail.com</b><span>Research materials are not for human consumption.</span></div></footer>
+
+
+
+<script>
+(function(){
+ const gate=document.getElementById('ageGate');
+ if(!gate) return;
+ if(localStorage.getItem('aurevix_gate_ok')==='1') gate.classList.add('hidden');
+ document.getElementById('gateEnter')?.addEventListener('click',()=>{
+   const ok=document.getElementById('gate21').checked &&
+            document.getElementById('gateResearch').checked &&
+            document.getElementById('gateNoMedical').checked;
+   if(!ok){
+     document.getElementById('gateError').textContent='Please confirm all three statements to continue.';
+     return;
+   }
+   localStorage.setItem('aurevix_gate_ok','1');
+   gate.classList.add('hidden');
+ });
+ document.getElementById('gateExit')?.addEventListener('click',()=>history.length>1?history.back():location.replace('about:blank'));
+})();
+</script>
+
+<div class="cart-backdrop" id="cartBackdropV8"></div>
+<aside class="cart-drawer" id="cartDrawerV8" aria-label="Shopping bag">
+  <div class="cart-drawer-head">
+    <div><span class="eyebrow">YOUR BAG</span><h2>Cart</h2></div>
+    <button class="cart-close" id="cartCloseV8" aria-label="Close cart">×</button>
+  </div>
+  <div class="cart-items-v8" id="cartItemsV8"></div>
+  <div class="cart-footer-v8">
+    <div class="shipping-progress" id="shippingProgressV8">Free standard shipping on $99+.</div>
+    <div class="cart-totals-v8">
+      <div><span>Cart</span><strong id="cartMerchandiseV8">$0.00</strong></div>
+      <div><span>Quantity discount</span><strong id="cartSavingsV8">−$0.00</strong></div>
+      <div><span>Subtotal</span><strong id="cartSubtotalV8">$0.00</strong></div>
+      <div><span>Standard shipping</span><strong id="cartShippingV8">$0.00</strong></div>
+      <div class="grand"><span>Total</span><strong id="cartTotalV8">$0.00</strong></div>
+    </div>
+    <a class="cart-checkout-btn disabled" id="cartCheckoutV8" href="checkout.html">Checkout ↗</a>
+  </div>
+</aside>
+
+<script src="app.js"></script>
+</body></html>

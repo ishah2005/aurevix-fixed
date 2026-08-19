@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head><meta name="robots" content="noindex,nofollow,noarchive">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Admin | Aurevix Sciences</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="topbar"><span>AUREVIX SCIENCES</span><span>ADMIN</span><span>ORDER MANAGEMENT</span></div>
+<header class="header">
+  <a href="index.html" class="logo-link"><img src="assets/logo.svg" alt="Aurevix Sciences"></a>
+  <nav><a href="index.html">Storefront</a><a href="catalog.html">Catalog</a><a href="coa.html">COAs</a></nav>
+</header>
+
+<main class="admin-page-v11">
+  <section class="admin-login-card" id="adminLoginV11">
+    <span class="eyebrow">PRIVATE ADMIN</span>
+    <h1>Order dashboard.</h1>
+    <p>Enter the admin key configured on the server. The key is stored only in this browser session.</p>
+    <div class="admin-login-row">
+      <input id="adminKeyV11" type="password" placeholder="Admin key">
+      <button id="adminLoginBtnV11">Open dashboard</button>
+    </div>
+    <div class="admin-error-v11" id="adminLoginStatusV11"></div>
+  </section>
+
+  <section class="admin-shell-v11" id="adminShellV11">
+    <div class="admin-top-v11">
+      <div><span class="eyebrow">AUREVIX OPERATIONS</span><h1>Orders.</h1></div>
+      <button class="admin-refresh" id="adminRefreshV11">Refresh</button>
+    </div>
+
+    <div class="admin-stats-v11">
+      <div class="admin-stat"><small>TOTAL ORDERS</small><b id="statTotalV11">0</b></div>
+      <div class="admin-stat"><small>AWAITING PAYMENT</small><b id="statPendingV11">0</b></div>
+      <div class="admin-stat"><small>PAID</small><b id="statPaidV11">0</b></div>
+      <div class="admin-stat"><small>SHIPPED</small><b id="statShippedV11">0</b></div>
+      <div class="admin-stat"><small>VERIFIED REVENUE</small><b id="statRevenueV11">$0.00</b></div>
+    </div>
+
+    <div class="admin-toolbar-v11">
+      <input id="adminSearchV11" placeholder="Search order #, name, or email">
+      <select id="adminStatusV11">
+        <option value="">All statuses</option>
+        <option>PENDING_PAYMENT</option>
+        <option>PAYMENT_SUBMITTED</option>
+        <option>PAID</option>
+        <option>PACKING</option>
+        <option>SHIPPED</option>
+        <option>CANCELLED</option>
+      </select>
+    </div>
+
+    <div class="admin-error-v11" id="adminErrorV11"></div>
+    <div class="admin-orders-v11" id="adminOrdersV11"></div>
+  </section>
+</main>
+
+<script src="admin-v11.js"></script>
+</body>
+</html>

@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Order Confirmation | Aurevix Sciences</title><link rel="stylesheet" href="styles.css"></head>
+<body>
+<div class="age-gate" id="ageGate">
+  <div class="age-gate-card">
+    <img class="gate-logo" src="assets/logo.svg" alt="Aurevix Sciences">
+    <span class="eyebrow">ACCESS CONFIRMATION</span>
+    <h2>21+ · Research use only.</h2>
+    <p>Please confirm each statement before entering the catalog.</p>
+    <div class="age-gate-checks">
+      <label><input type="checkbox" id="gate21"> I am 21 years of age or older.</label>
+      <label><input type="checkbox" id="gateResearch"> I understand Aurevix products are offered for legitimate laboratory, analytical, or in-vitro research purposes only and are not for human or veterinary use.</label>
+      <label><input type="checkbox" id="gateNoMedical"> I understand Aurevix products are not medicines and are not offered to diagnose, treat, cure, or prevent disease.</label>
+    </div>
+    <div class="age-gate-actions">
+      <button class="gate-enter" id="gateEnter">Enter Aurevix</button>
+    </div>
+    <div class="gate-error" id="gateError"></div>
+    <div class="gate-researcher-exit">Not a researcher? <button type="button" id="gateExit">Exit</button></div>
+  </div>
+</div>
+<div class="ruo-banner"><b>RESEARCH USE ONLY:</b> Laboratory, analytical, and in-vitro research only. Not for human or veterinary use.</div>
+<div class="topbar"><span>AUREVIX SCIENCES</span><span>ORDER CONFIRMATION</span><span>aurevixsciences@gmail.com</span></div>
+
+<header class="header">
+  <a href="index.html" class="logo-link"><img src="assets/logo.svg" alt="Aurevix Sciences"></a>
+  <nav><a href="catalog.html">Catalog</a><a href="coa.html">COAs</a><a href="order-documents.html">Order Documents</a></nav>
+  <button class="cart-trigger" data-open-cart>Bag <span data-cart-count>0</span></button>
+</header>
+
+<main class="confirmation-page" id="confirmationV8">
+  <div class="confirmation-card">
+    <div class="confirmation-icon">✓</div>
+    <span class="eyebrow" style="display:block;margin-top:18px">ORDER RECEIVED</span>
+    <h1>Thank you.</h1>
+    <p>Your order request has been created. Once the production backend and approved payment workflow are connected, this step can automatically store the order, send confirmation emails, and move the order into fulfillment.</p>
+    <div class="confirmation-meta">
+      <div><small>ORDER NUMBER</small><b id="confirmOrderV8">—</b></div>
+      <div><small>EMAIL</small><b id="confirmEmailV8">—</b></div>
+      <div><small>ORDER TOTAL</small><b id="confirmTotalV8">$0.00</b></div>
+      <div><small>STATUS</small><b>Pending</b></div>
+    </div>
+    <p id="confirmPreviewNoteV8"></p>
+    <div class="confirmation-actions">
+      <a href="catalog.html">Continue browsing</a>
+      <a class="alt" href="order-documents.html">Order Documents</a>
+    </div>
+  </div>
+</main>
+<script src="app.js"></script>
+<script>
+(function(){
+ const gate=document.getElementById('ageGate');
+ if(!gate) return;
+ if(localStorage.getItem('aurevix_gate_ok')==='1') gate.classList.add('hidden');
+ document.getElementById('gateEnter')?.addEventListener('click',()=>{
+   const ok=document.getElementById('gate21').checked &&
+            document.getElementById('gateResearch').checked &&
+            document.getElementById('gateNoMedical').checked;
+   if(!ok){
+     document.getElementById('gateError').textContent='Please confirm all three statements to continue.';
+     return;
+   }
+   localStorage.setItem('aurevix_gate_ok','1');
+   gate.classList.add('hidden');
+ });
+ document.getElementById('gateExit')?.addEventListener('click',()=>history.length>1?history.back():location.replace('about:blank'));
+})();
+</script>
+</body></html>

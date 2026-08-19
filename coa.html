@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Certificates of Analysis | Aurevix Sciences</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="age-gate" id="ageGate">
+  <div class="age-gate-card">
+    <img class="gate-logo" src="assets/logo.svg" alt="Aurevix Sciences">
+    <span class="eyebrow">ACCESS CONFIRMATION</span>
+    <h2>21+ · Research use only.</h2>
+    <p>Please confirm each statement before entering the catalog.</p>
+    <div class="age-gate-checks">
+      <label><input type="checkbox" id="gate21"> I am 21 years of age or older.</label>
+      <label><input type="checkbox" id="gateResearch"> I understand Aurevix products are offered for legitimate laboratory, analytical, or in-vitro research purposes only and are not for human or veterinary use.</label>
+      <label><input type="checkbox" id="gateNoMedical"> I understand Aurevix products are not medicines and are not offered to diagnose, treat, cure, or prevent disease.</label>
+    </div>
+    <div class="age-gate-actions">
+      <button class="gate-enter" id="gateEnter">Enter Aurevix</button>
+    </div>
+    <div class="gate-error" id="gateError"></div>
+    <div class="gate-researcher-exit">Not a researcher? <button type="button" id="gateExit">Exit</button></div>
+  </div>
+</div>
+<div class="ruo-banner"><b>RESEARCH USE ONLY:</b> Laboratory, analytical, and in-vitro research only. Not for human or veterinary use.</div>
+
+<div class="topbar"><span>COA LIBRARY</span><span>Independent analytical reports</span><span>Support: aurevixsciences@gmail.com</span></div>
+
+<header class="header">
+  <a href="index.html" class="logo-link"><img src="assets/logo.svg" alt="Aurevix Sciences"></a>
+  <nav><a href="index.html#shop">Shop</a><a href="index.html#quality">Quality</a><a href="coa.html">COAs</a><a href="order-documents.html">Order Documents</a><a href="index.html#faq">FAQ</a></nav>
+  <div class="header-actions"><a class="admin-link" href="index.html">Home</a></div>
+<button class="cart-trigger" data-open-cart>Bag <span data-cart-count>0</span></button></header>
+
+<main class="coa-main wrap">
+  <section class="coa-hero">
+    <span class="eyebrow">CERTIFICATE LIBRARY</span>
+    <h1>Proof, organized.</h1>
+    <p>Independent analytical reports are displayed with the sample name, tested batch, measured content, purity, and analysis date shown in the report.</p>
+  </section>
+
+  <section class="coa-search-panel">
+    <div>
+      <span class="eyebrow">LOT LOOKUP</span>
+      <h2>Search a batch.</h2>
+      <p>Try <b>JP20260010</b> or <b>JP20260015</b>.</p>
+    </div>
+    <div class="coa-search-box">
+      <input id="coaLookup" placeholder="Enter batch / lot number">
+      <button id="coaLookupBtn">Search</button>
+      <small id="coaLookupStatus">2 reports currently listed.</small>
+    </div>
+  </section>
+
+  <section class="coa-cards" id="coaCards">
+    <article class="coa-card" data-batch="JP20260010" data-product="GHK-Cu GHKCU100">
+      <div class="coa-card-top">
+        <span class="coa-product">GHK-Cu</span>
+        <span class="coa-status">REPORT ON FILE</span>
+      </div>
+      <h3>GHK-Cu 100 mg</h3>
+      <p class="coa-sub">Janoshik test report · Sample GHKCU100</p>
+      <div class="coa-metrics">
+        <div><small>BATCH</small><b>JP20260010</b></div>
+        <div><small>MEASURED CONTENT</small><b>103.80 mg</b></div>
+        <div><small>PURITY</small><b>99.814%</b></div>
+        <div><small>ANALYSIS DATE</small><b>10 Apr 2026</b></div>
+      </div>
+      <div class="coa-note-inline">Use this report as the live product COA only when the Aurevix inventory is confirmed to be from batch JP20260010.</div>
+      <a class="coa-open" href="assets/coa-ghkcu-jp20260010.pdf" target="_blank">Open full report ↗</a>
+    </article>
+
+    <article class="coa-card" data-batch="JP20260015" data-product="Retatrutide RT10 GLP-3 RT">
+      <div class="coa-card-top">
+        <span class="coa-product">GLP-3 RT</span>
+        <span class="coa-status">REPORT ON FILE</span>
+      </div>
+      <h3>GLP-3 RT / RT10</h3>
+      <p class="coa-sub">Janoshik report identifies the tested material as Retatrutide</p>
+      <div class="coa-metrics">
+        <div><small>BATCH</small><b>JP20260015</b></div>
+        <div><small>MEASURED CONTENT</small><b>11.13 mg</b></div>
+        <div><small>PURITY</small><b>99.103%</b></div>
+        <div><small>ANALYSIS DATE</small><b>05 May 2026</b></div>
+      </div>
+      <div class="coa-note-inline">The report itself identifies the tested compound as Retatrutide. This card keeps that identification visible rather than using GLP-3 RT as a substitute identity.</div>
+      <a class="coa-open" href="assets/coa-rt10-jp20260015.pdf" target="_blank">Open full report ↗</a>
+    </article>
+  </section>
+
+  <section class="coa-disclaimer">
+    <b>Important</b>
+    <p>These reports document the samples and batches shown in the reports. A report should only be represented as supporting a specific Aurevix unit when that inventory has been confirmed to come from the corresponding tested batch.</p>
+  </section>
+</main>
+
+<footer><img src="assets/logo.svg" alt="Aurevix Sciences"><div><b>aurevixsciences@gmail.com</b><span>Research materials are not for human consumption.</span></div></footer>
+
+<script>
+const input=document.getElementById('coaLookup');
+const btn=document.getElementById('coaLookupBtn');
+const status=document.getElementById('coaLookupStatus');
+const cards=[...document.querySelectorAll('.coa-card')];
+function search(){
+  const q=input.value.trim().toLowerCase();
+  let shown=0;
+  cards.forEach(card=>{
+    const hay=(card.dataset.batch+' '+card.dataset.product).toLowerCase();
+    const ok=!q||hay.includes(q);
+    card.style.display=ok?'block':'none';
+    if(ok) shown++;
+  });
+  status.textContent=q ? `${shown} matching report${shown===1?'':'s'} found.` : '2 reports currently listed.';
+}
+btn.addEventListener('click',search);
+input.addEventListener('keydown',e=>{if(e.key==='Enter')search()});
+</script>
+
+<script>
+(function(){
+ const gate=document.getElementById('ageGate');
+ if(!gate) return;
+ if(localStorage.getItem('aurevix_gate_ok')==='1') gate.classList.add('hidden');
+ document.getElementById('gateEnter')?.addEventListener('click',()=>{
+   const ok=document.getElementById('gate21').checked &&
+            document.getElementById('gateResearch').checked &&
+            document.getElementById('gateNoMedical').checked;
+   if(!ok){
+     document.getElementById('gateError').textContent='Please confirm all three statements to continue.';
+     return;
+   }
+   localStorage.setItem('aurevix_gate_ok','1');
+   gate.classList.add('hidden');
+ });
+ document.getElementById('gateExit')?.addEventListener('click',()=>history.length>1?history.back():location.replace('about:blank'));
+})();
+</script>
+
+<div class="cart-backdrop" id="cartBackdropV8"></div>
+<aside class="cart-drawer" id="cartDrawerV8" aria-label="Shopping bag">
+  <div class="cart-drawer-head">
+    <div><span class="eyebrow">YOUR BAG</span><h2>Cart</h2></div>
+    <button class="cart-close" id="cartCloseV8" aria-label="Close cart">×</button>
+  </div>
+  <div class="cart-items-v8" id="cartItemsV8"></div>
+  <div class="cart-footer-v8">
+    <div class="shipping-progress" id="shippingProgressV8">Free standard shipping on $99+.</div>
+    <div class="cart-totals-v8">
+      <div><span>Cart</span><strong id="cartMerchandiseV8">$0.00</strong></div>
+      <div><span>Quantity discount</span><strong id="cartSavingsV8">−$0.00</strong></div>
+      <div><span>Subtotal</span><strong id="cartSubtotalV8">$0.00</strong></div>
+      <div><span>Standard shipping</span><strong id="cartShippingV8">$0.00</strong></div>
+      <div class="grand"><span>Total</span><strong id="cartTotalV8">$0.00</strong></div>
+    </div>
+    <a class="cart-checkout-btn disabled" id="cartCheckoutV8" href="checkout.html">Checkout ↗</a>
+  </div>
+</aside>
+
+<script src="app.js"></script>
+</body></html>
